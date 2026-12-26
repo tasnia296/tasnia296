@@ -1,4 +1,4 @@
-# Hi, I'm Tasnia Tahsin Fateha 👋
+Hi, I'm Tasnia Tahsin Fateha 
 
 ### CSE Student | AI/ML Researcher | Deep Learning | Graph Neural Networks
 
@@ -6,9 +6,8 @@ I am a Computer Science and Engineering student at Bangladesh University of Busi
 
 I have published two research papers and am interested in research-driven graduate studies in Computer Science, Artificial Intelligence, and Data Science.
 
----
 
-## 🔬 Research Interests
+##  Research Interests
 
 - Artificial Intelligence
 - Machine Learning
@@ -17,9 +16,9 @@ I have published two research papers and am interested in research-driven gradua
 - Computer Vision
 - Data Science
 
----
+-
 
-## 💻 Technical Skills
+##  Technical Skills
 
 **Programming:**  
 Python, C, C++, JavaScript
@@ -33,7 +32,7 @@ NumPy, Pandas, Matplotlib
 **Tools:**  
 Git, GitHub, Postman, Linux
 
-## 📚 Research
+##  Research
 My research applies deep learning to medical image analysis.
 
 ### 1. An Interpretable Deep Learning Approach for Multi-Disease Skin Lesion Classification Using a Custom Convolutional Neural Network: A Comparative Study
@@ -58,13 +57,13 @@ My research applies deep learning to medical image analysis.
 
 ---
 
-## 🎓 Education
+##  Education
 
 **Bangladesh University of Business and Technology (BUBT)**  
 Bachelor of Science in Computer Science & Engineering  
 CGPA: 3.00 *(Target)*
 
-## 📫 Contact
+##  Contact
 - **LinkedIn:** [Tasnia Tahsin](https://www.linkedin.com/in/tasnia-tahsin-69a895283/)
 - **Email:** tasniat181@gmail.com
 
