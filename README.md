@@ -33,29 +33,21 @@ NumPy, Pandas, Matplotlib
 **Tools:**  
 Git, GitHub, Postman, Linux
 
----
+## 📚 Research
+My research applies deep learning to medical image analysis.
 
-## 📚 Publications
+### 1. An Interpretable Deep Learning Approach for Multi-Disease Skin Lesion Classification Using a Custom Convolutional Neural Network: A Comparative Study
+- **Conference:** IEEE ICCIT 2025
+- **Link:** [IEEE Xplore](https://ieeexplore.ieee.org/document/11491806)
 
-I have published two research papers in the field of [Your Research Area].
+### 2. PolypUNet+: An Attention-Guided Encoder–Decoder Network with Multi-Scale Context for Colorectal Polyp Segmentation
+- **Focus:** Colorectal polyp segmentation in colonoscopy images
 
-## Research
-
-**An Interpretable Deep Learning Approach for Multi-Disease Skin Lesion Classification Using a Custom Convolutional Neural Network: A Comparative Study**
-IEEE ICCIT 2025 · [IEEE Xplore](https://ieeexplore.ieee.org/document/11491806)
-
-**PolypUNet+: An Attention-Guided Encoder–Decoder Network with Multi-Scale Context for Colorectal Polyp Segmentation**
-
-## Contact
-[LinkedIn](https://www.linkedin.com/in/tasnia-tahsin-69a895283/) · tasniat181@gmail.com
-
-### 2. [Research Paper Title]
-- Journal/Conference: [Name]
-- Year: [Year]
-- DOI: [DOI]
-- [Publication Link]
-
----
+## 🛠️ Skills
+- **Languages:** HTML, CSS, JavaScript, Python, Java
+- **Frontend:** React, Bootstrap, Tailwind CSS
+- **Testing:** Manual testing, Postman, Playwright, Selenium
+- **Tools:** Git, GitHub, VS Code
 
 ## 🚀 Projects
 
@@ -72,10 +64,8 @@ IEEE ICCIT 2025 · [IEEE Xplore](https://ieeexplore.ieee.org/document/11491806)
 Bachelor of Science in Computer Science & Engineering  
 CGPA: 3.00 *(Target)*
 
----
-
 ## 📫 Contact
-
-**Email:** tasniat181@gmail.com
+- **LinkedIn:** [Tasnia Tahsin](https://www.linkedin.com/in/tasnia-tahsin-69a895283/)
+- **Email:** tasniat181@gmail.com
 
 **Location:** Dhaka, Bangladesh
